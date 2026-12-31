@@ -9,5 +9,7 @@ $score7 = 80;
 $score8 = 95; 
 $score9 = 30; 
 $score10 = 60;
-echo $score1 + $score2 + $score3 + $score4 + $score5 + $score6 + $score7 + $score8 + $score9 + $score10;
+$total = $score1 + $score2 + $score3 + $score4 + $score5 + $score6 + $score7 + $score8 + $score9 + $score10;
+$average = $total/10;
+echo "合計{$total}点、平均{$average}点";
 ?>
